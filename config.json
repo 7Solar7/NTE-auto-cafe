@@ -1,0 +1,68 @@
+{
+  "open_shop_pos": {
+    "x": 0.5,
+    "y": 0.7
+  },
+  "red_drink_glass_pos": {
+    "x": 0.928125,
+    "y": 0.721296
+  },
+  "red_drink_carton_pos": {
+    "x": 0.882812,
+    "y": 0.582407
+  },
+  "serve_pos": {
+    "x": 0.5,
+    "y": 0.85
+  },
+  "exit_stage_pos": {
+    "x": 0.3,
+    "y": 0.6
+  },
+  "claim_pos": {
+    "x": 0.5,
+    "y": 0.7
+  },
+  "rechallenge_pos": {
+    "x": 0.5,
+    "y": 0.7
+  },
+  "max_red_drinks": 2,
+  "template_threshold": 0.699999988079071,
+  "templates_dir": "templates/",
+  "hsv_low_red1": [
+    0,
+    120,
+    70
+  ],
+  "hsv_high_red1": [
+    10,
+    255,
+    255
+  ],
+  "hsv_low_red2": [
+    170,
+    120,
+    70
+  ],
+  "hsv_high_red2": [
+    180,
+    255,
+    255
+  ],
+  "cast_delay": 1.0,
+  "cooldown_between_rounds": 2.0,
+  "round_timeout": 120.0,
+  "click_offset_x": 0,
+  "click_offset_y": 0,
+  "sensitivity": 1.0,
+  "screen_index": 0,
+  "game_window_title": "HTGAME",
+  "humanize_input": true,
+  "jitter_range": 3,
+  "reaction_delay_min": 0.05000000074505806,
+  "reaction_delay_max": 0.15000000596046448,
+  "debug_mode": true,
+  "save_screenshots": false,
+  "log_level": "INFO"
+}
